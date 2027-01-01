@@ -463,6 +463,25 @@ h1, h2, h3, h4, h5, h6 {
     .nav-links {
         display: none;
     }
+    .contact-card {
+        padding: 30px 18px;
+    }
+    .contact-methods {
+        gap: 16px;
+    }
+    .contact-btn {
+        min-width: 0;
+        width: 100%;
+        padding: 16px 18px;
+        gap: 12px;
+    }
+    .contact-btn div {
+        min-width: 0;
+    }
+    .contact-btn div strong {
+        font-size: 0.98rem;
+        overflow-wrap: anywhere;
+    }
 }
 
 /* --- New Portfolio Ranked Additions --- */
@@ -669,7 +688,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Floating Side Social Dock */
 .floating-socials {
     position: fixed;
-    right: 18px;
+    right: 14px;
     top: 50%;
     transform: translateY(-50%);
     z-index: 95;
@@ -684,6 +703,12 @@ h1, h2, h3, h4, h5, h6 {
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.08);
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.55);
+}
+
+@media (min-width: 901px) {
+    .hero {
+        padding-right: 92px;
+    }
 }
 
 .floating-socials .social-icon-btn {
