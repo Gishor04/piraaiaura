@@ -643,32 +643,27 @@ h1, h2, h3, h4, h5, h6 {
     padding: 9px 16px;
     border-radius: 999px;
     text-decoration: none;
-    background: linear-gradient(135deg, #86efac, #4ade80);
-    border: 1px solid #bbf7d0;
-    color: #052e16;
+    color: #ffffff;
     font-size: 0.9rem;
     font-weight: 600;
-    box-shadow: 0 4px 18px rgba(74, 222, 128, 0.3);
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
 }
 
 .social-pill i {
     font-size: 1.2rem;
-    color: #052e16;
+    color: #ffffff;
     transition: transform 0.3s ease;
 }
 
 .social-pill:hover {
     transform: translateY(-3px);
-    background: linear-gradient(135deg, #bbf7d0, #4ade80);
-    border-color: #dcfce7;
-    box-shadow: 0 8px 26px rgba(74, 222, 128, 0.52);
-    color: #052e16;
+    filter: brightness(1.1);
+    color: #ffffff;
 }
 
 .social-pill:hover i {
     transform: scale(1.1);
-    color: #052e16;
+    color: #ffffff;
 }
 
 .footer-socials {
@@ -688,18 +683,79 @@ h1, h2, h3, h4, h5, h6 {
     align-items: center;
     justify-content: center;
     text-decoration: none;
-    background: linear-gradient(135deg, #86efac, #4ade80);
-    border: 1px solid #bbf7d0;
-    color: #052e16;
+    color: #ffffff;
     font-size: 1.35rem;
-    box-shadow: 0 4px 16px rgba(74, 222, 128, 0.28);
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
 }
 
 .footer-social-btn:hover {
     transform: translateY(-4px);
-    background: linear-gradient(135deg, #bbf7d0, #4ade80);
-    border-color: #dcfce7;
-    color: #052e16;
-    box-shadow: 0 8px 24px rgba(74, 222, 128, 0.5);
+    filter: brightness(1.1);
+    color: #ffffff;
+}
+
+/* Official Brand Colors per Social Platform */
+.social-facebook {
+    background: linear-gradient(135deg, #1877F2, #0d65d9);
+    border-color: rgba(96, 165, 250, 0.7);
+    box-shadow: 0 4px 18px rgba(24, 119, 242, 0.42);
+}
+
+.social-facebook:hover {
+    box-shadow: 0 8px 26px rgba(24, 119, 242, 0.65);
+}
+
+.social-instagram {
+    background: linear-gradient(135deg, #f58529, #dd2a7b 55%, #8134af);
+    border-color: rgba(244, 114, 182, 0.7);
+    box-shadow: 0 4px 18px rgba(221, 42, 123, 0.42);
+}
+
+.social-instagram:hover {
+    box-shadow: 0 8px 26px rgba(221, 42, 123, 0.65);
+}
+
+.social-linkedin {
+    background: linear-gradient(135deg, #0A66C2, #004182);
+    border-color: rgba(56, 189, 248, 0.6);
+    box-shadow: 0 4px 18px rgba(10, 102, 194, 0.42);
+}
+
+.social-linkedin:hover {
+    box-shadow: 0 8px 26px rgba(10, 102, 194, 0.65);
+}
+
+.social-x {
+    background: linear-gradient(135deg, #1f2937, #000000);
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 4px 18px rgba(255, 255, 255, 0.16);
+}
+
+.social-x:hover {
+    border-color: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 8px 26px rgba(255, 255, 255, 0.3);
+}
+
+.social-tiktok {
+    background: linear-gradient(135deg, #16161d, #010101);
+    border-color: rgba(37, 244, 238, 0.75);
+    box-shadow: -2px 2px 14px rgba(37, 244, 238, 0.45), 2px -2px 14px rgba(254, 44, 85, 0.45);
+}
+
+.social-tiktok i {
+    text-shadow: -1.5px 0 #25F4EE, 1.5px 0 #FE2C55;
+}
+
+.social-tiktok:hover {
+    box-shadow: -3px 3px 20px rgba(37, 244, 238, 0.65), 3px -3px 20px rgba(254, 44, 85, 0.65);
+}
+
+.social-whatsapp {
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    border-color: rgba(74, 222, 128, 0.7);
+    box-shadow: 0 4px 18px rgba(37, 211, 102, 0.42);
+}
+
+.social-whatsapp:hover {
+    box-shadow: 0 8px 26px rgba(37, 211, 102, 0.65);
 }
